@@ -1,0 +1,2 @@
+/nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/ar qc ../../lib/Release/libpluginterfaces.a CMakeFiles/pluginterfaces.dir/base/conststringtable.cpp.o CMakeFiles/pluginterfaces.dir/base/coreiids.cpp.o CMakeFiles/pluginterfaces.dir/base/funknown.cpp.o CMakeFiles/pluginterfaces.dir/base/ustring.cpp.o
+/nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/ranlib ../../lib/Release/libpluginterfaces.a

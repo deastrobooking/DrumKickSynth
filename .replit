@@ -1,0 +1,30 @@
+modules = ["cpp-clang14"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+packages = ["cmake"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Build VST3 Plugin"
+
+[[workflows.workflow]]
+name = "Build VST3 Plugin"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd build && cmake --build . --target KickDrumSynth --config Release"
+
+[workflows.workflow.metadata]
+outputType = "console"
