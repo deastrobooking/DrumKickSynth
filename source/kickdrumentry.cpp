@@ -10,27 +10,27 @@
 using namespace Steinberg::Vst;
 
 BEGIN_FACTORY_DEF ("KickDrum Synth", 
-				   "https://www.kickdrumsynth.com", 
-				   "mailto:info@kickdrumsynth.com")
+                                   "https://www.kickdrumsynth.com", 
+                                   "mailto:info@kickdrumsynth.com")
 
-	DEF_CLASS2 (INLINE_UID_FROM_FUID(kKickDrumProcessorUID),
-				PClassInfo::kManyInstances,
-				kVstAudioEffectClass,
-				stringPluginName,
-				Vst::kInstrument,
-				KickDrumVST3Category,
-				FULL_VERSION_STR,
-				kVstVersionString,
-				KickDrumProcessor::createInstance)
+        DEF_CLASS2 (INLINE_UID_FROM_FUID(kKickDrumProcessorUID),
+                                PClassInfo::kManyInstances,
+                                kVstAudioEffectClass,
+                                stringPluginName,
+                                Vst::kDistributable,
+                                Vst::PlugType::kInstrumentSynth,
+                                FULL_VERSION_STR,
+                                kVstVersionString,
+                                KickDrumProcessor::createInstance)
 
-	DEF_CLASS2 (INLINE_UID_FROM_FUID(kKickDrumControllerUID),
-				PClassInfo::kManyInstances,
-				kVstComponentControllerClass,
-				stringPluginName "Controller",
-				0,
-				"",
-				FULL_VERSION_STR,
-				kVstVersionString,
-				KickDrumController::createInstance)
+        DEF_CLASS2 (INLINE_UID_FROM_FUID(kKickDrumControllerUID),
+                                PClassInfo::kManyInstances,
+                                kVstComponentControllerClass,
+                                stringPluginName "Controller",
+                                0,
+                                "",
+                                FULL_VERSION_STR,
+                                kVstVersionString,
+                                KickDrumController::createInstance)
 
 END_FACTORY

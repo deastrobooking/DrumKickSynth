@@ -1,0 +1,44 @@
+{
+  "Name": "KickDrumSynth",
+  "Version": "1.0.0.0",
+  "Factory Info": {
+    "Vendor": "KickDrum Synth",
+    "URL": "https://www.kickdrumsynth.com",
+    "E-Mail": "mailto:info@kickdrumsynth.com",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "12345678123456781234567812345678",
+      "Category": "Audio Module Class",
+      "Name": "KickDrumSynth",
+      "Vendor": "KickDrum Synth",
+      "Version": "1.0.0.1",
+      "SDKVersion": "VST 3.7.7",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 1,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "87654321876543218765432187654321",
+      "Category": "Component Controller Class",
+      "Name": "KickDrumSynthController",
+      "Vendor": "KickDrum Synth",
+      "Version": "1.0.0.1",
+      "SDKVersion": "VST 3.7.7",
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

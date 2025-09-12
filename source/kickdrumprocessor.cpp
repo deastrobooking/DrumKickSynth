@@ -14,6 +14,14 @@ namespace Steinberg {
 namespace Vst {
 
 KickDrumProcessor::KickDrumProcessor()
+: fVolume(1.0f)
+, fFrequency(60.0f)
+, fDecay(0.5f)
+, fPunch(0.3f)
+, mSampleRate(44100.0)
+, mPhase(0.0f)
+, mEnvelope(0.0f)
+, mNoteTriggered(false)
 {
         setControllerClass(kKickDrumControllerUID);
 }

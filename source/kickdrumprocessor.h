@@ -25,20 +25,18 @@ public:
         tresult PLUGIN_API setState (IBStream* state) SMTG_OVERRIDE;
         tresult PLUGIN_API getState (IBStream* state) SMTG_OVERRIDE;
 
-        OVERRIDE_REFCOUNT (AudioEffect)
-
-private:
+protected:
         // Kick drum synthesis parameters
-        float fVolume = 1.0f;
-        float fFrequency = 60.0f;
-        float fDecay = 0.5f;
-        float fPunch = 0.3f;
+        float fVolume;
+        float fFrequency;
+        float fDecay;
+        float fPunch;
         
         // Synthesis state
-        double mSampleRate = 44100.0;
-        float mPhase = 0.0f;
-        float mEnvelope = 0.0f;
-        bool mNoteTriggered = false;
+        double mSampleRate;
+        float mPhase;
+        float mEnvelope;
+        bool mNoteTriggered;
         
         void generateKickDrum(float* outputL, float* outputR, int32 numSamples);
         void triggerNote();
